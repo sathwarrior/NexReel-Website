@@ -1,0 +1,10 @@
+Project rules
+- TypeScript use karo. Files chhoti rakho, ek file ka ek kaam.
+- Comments sirf wahan likho jahan "kyun" samjhana zaroori ho. Har line pe comment nahi.
+- Comments casual Hinglish mein (Roman script), jaise ek developer apne liye likhta hai.
+- Comments mein emoji, bade banner, ya "Step 1, Step 2" nahi.
+- Variable aur function ke naam simple English mein.
+- Unused code, extra console.log aur fake data hata do.
+- Secret keys code mein kabhi nahi. .env use karo.
+- Naya package add karne se pehle batao kyun chahiye.
+- Har phase ke baad app chala ke check karo, phir aage badho.

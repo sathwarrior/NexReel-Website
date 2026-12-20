@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-bg: #fff7f9;
+  --color-surface: #ffffff;
+  --color-fg: #2b1a23;
+  --color-muted: #90707e;
+  --glass-bg: rgba(255, 255, 255, 0.55);
+  --glass-border: rgba(231, 90, 141, 0.16);
+}
+
+.dark {
+  --color-bg: #160f14;
+  --color-surface: #201720;
+  --color-fg: #f8eef3;
+  --color-muted: #a98e9b;
+  --glass-bg: rgba(255, 133, 174, 0.07);
+  --glass-border: rgba(255, 133, 174, 0.16);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg text-fg antialiased;
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+}
+
+::selection {
+  @apply bg-rose/30;
+}
+
+@layer components {
+  .glass {
+    background-color: var(--glass-bg);
+    border: 1px solid var(--glass-border);
+    @apply backdrop-blur-xl;
+  }
+}
